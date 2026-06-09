@@ -1,0 +1,19 @@
+0 verbose cli F:\nodejs\node.exe F:\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@11.13.0
+2 info using node@v24.16.0
+3 silly config load:file:F:\nodejs\node_modules\npm\npmrc
+4 silly config load:file:G:\studycode\武馆客服系统\.npmrc
+5 silly config load:file:C:\Users\kkk\.npmrc
+6 silly config load:file:F:\nodejs\node_global\etc\npmrc
+7 verbose title npm ls element-plus
+8 verbose argv "ls" "element-plus"
+9 verbose logfile logs-max:10 dir:G:\studycode\武馆客服系统\.npm-cache\_logs\2026-06-07T07_51_56_014Z-
+10 verbose logfile G:\studycode\武馆客服系统\.npm-cache\_logs\2026-06-07T07_51_56_014Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 verbose cwd G:\studycode\武馆客服系统
+14 verbose os Windows_NT 10.0.22631
+15 verbose node v24.16.0
+16 verbose npm  v11.13.0
+17 verbose exit 1
+18 verbose code 1
